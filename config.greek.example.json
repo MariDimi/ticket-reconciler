@@ -1,0 +1,39 @@
+{
+  "_comment": "Example for Greek column titles. Copy to config.json next to the script. File names go on the command line.",
+
+  "sheet_a": 0,
+  "header_row_a": 11,
+
+  "sheet_b": 0,
+  "header_row_b": 1,
+
+  "columns_a": {
+    "person": "ΚΩΔΙΚΟΣ ΩΦΕΛΟΥΜΕΝΟΥ ΣΤΟ ΣΥΣΤΗΜΑ ΔΙΚΑΙΟΥΧΟΥ",
+    "ticket": "ΑΑ ΔΕΛΤΙΟΥ",
+    "type": "ΕΙΔΟΣ ΔΕΛΤΙΟΥ",
+    "status": "ΚΑΤΑΣΤΑΣΗ ΔΕΛΤΙΟΥ"
+  },
+
+  "columns_b": {
+    "person": "Κωδικός Αποδέκτη",
+    "entry_ticket": "Δελτίο Εισόδου",
+    "entry_status": "Κατάσταση Δελτίου Εισόδου",
+    "exit_ticket": "Δελτίο Εξόδου",
+    "exit_status": "Κατάσταση Δελτίου Εξόδου"
+  },
+
+  "type_values": {
+    "entry": "ΕΙΣΟΔΟΥ",
+    "exit": "ΕΞΟΔΟΥ"
+  },
+
+  "value_equivalents": {
+    "Υποβληθέν": "Υποβλήθηκε"
+  },
+
+  "ignore_values_a": [
+    "Άκυρο/Ανενεργό"
+  ],
+
+  "report_file": "ticket_check_report.xlsx"
+}

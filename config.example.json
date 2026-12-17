@@ -1,0 +1,39 @@
+{
+  "_comment": "Copy to config.json and edit. config.json is git-ignored. File names are NOT set here: pass --file-a / --file-b on the command line.",
+
+  "sheet_a": 0,
+  "header_row_a": 1,
+
+  "sheet_b": 0,
+  "header_row_b": 1,
+
+  "columns_a": {
+    "person": "Person ID",
+    "ticket": "Ticket No",
+    "type": "Ticket Type",
+    "status": "Ticket Status"
+  },
+
+  "columns_b": {
+    "person": "Person ID",
+    "entry_ticket": "Entry Ticket",
+    "entry_status": "Entry Status",
+    "exit_ticket": "Exit Ticket",
+    "exit_status": "Exit Status"
+  },
+
+  "type_values": {
+    "entry": "ENTRY",
+    "exit": "EXIT"
+  },
+
+  "value_equivalents": {
+    "Submitted": "Was submitted"
+  },
+
+  "ignore_values_a": [
+    "Void"
+  ],
+
+  "report_file": "ticket_check_report.xlsx"
+}

@@ -1,0 +1,19 @@
+# Local, private settings and data: never commit
+config.json
+*.local.json
+.env
+
+# Spreadsheets (inputs and reports contain personal data)
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+data/
+reports/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
